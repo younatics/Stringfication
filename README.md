@@ -1,8 +1,7 @@
 # Stringfication
 
 [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-brightgreen.svg?style=flat)](https://www.swift.org/package-manager/)
-[![CocoaPods](https://img.shields.io/cocoapods/v/Stringfication.svg?style=flat)](https://cocoapods.org/pods/Stringfication)
-[![Platform](https://img.shields.io/badge/platform-iOS%2013.0%2B-lightgrey.svg?style=flat)](https://github.com/younatics/Stringfication/blob/master/Package.swift)
+[![Platform](https://img.shields.io/badge/platform-iOS%2015.0%2B-lightgrey.svg?style=flat)](https://github.com/younatics/Stringfication/blob/master/Package.swift)
 [![Swift 6.0](https://img.shields.io/badge/Swift-6.0-orange.svg?style=flat)](https://developer.apple.com/swift/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat)](https://github.com/younatics/Stringfication/blob/master/LICENSE)
 
@@ -16,7 +15,7 @@ See [CHANGELOG](https://github.com/younatics/Stringfication/blob/master/CHANGELO
 
 ## Requirements
 
-`Stringfication` requires Swift 6.0 and iOS 15.0 or later. It supports Swift Package Manager and CocoaPods.
+`Stringfication` requires Swift 6.0 and iOS 15.0 or later. Install it with Swift Package Manager.
 
 ## Installation
 
@@ -34,15 +33,6 @@ Or add it to your `Package.swift`:
 dependencies: [
     .package(url: "https://github.com/younatics/Stringfication.git", from: "2.0.0")
 ]
-```
-
-### CocoaPods
-
-Stringfication is available through [CocoaPods](http://cocoapods.org). To install
-it, simply add the following line to your Podfile:
-
-```ruby
-pod 'Stringfication', '2.0.0'
 ```
 
 ## Usage
